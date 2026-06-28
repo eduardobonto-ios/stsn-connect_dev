@@ -423,7 +423,7 @@ export default function FacultyPortal() {
 
             <div className="bg-white p-5 rounded-xl border border-stsn-beige shadow-xs">
               <span className="text-[10px] font-mono uppercase text-stone-400 font-semibold block">My Specialization</span>
-              <span className="text-sm font-semibold text-[#3E1E09] block mt-2 truncate">{currentTeacher.specialization}</span>
+              <span className="text-sm font-semibold text-[#0F2347] block mt-2 truncate">{currentTeacher.specialization}</span>
               <span className="text-[10px] text-stone-400 block">Lead Instructor Status</span>
             </div>
 

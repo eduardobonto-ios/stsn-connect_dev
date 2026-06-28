@@ -239,7 +239,7 @@ export function ReceiptPreview({
 
       {/* School Header */}
       <div className="text-center pb-4 border-b border-dashed border-stone-300">
-        <h2 className="font-display font-extrabold text-[#3E1E09] tracking-tight text-base leading-tight">{schoolName}</h2>
+        <h2 className="font-display font-extrabold text-[#0F2347] tracking-tight text-base leading-tight">{schoolName}</h2>
         <p className="text-[9px] text-stone-500 mt-0.5">{schoolAddress}</p>
         <div className="mt-3">
           <p className="text-stsn-gold font-bold text-sm tracking-widest uppercase">Official Receipt</p>
@@ -460,7 +460,7 @@ export function ReportCardPreview({ student, grades, subjects }: { student: Stud
                       <td className="p-2 text-center font-mono text-stone-600">{row.q2}</td>
                       <td className="p-2 text-center font-mono text-stone-600">{row.q3}</td>
                       <td className="p-2 text-center font-mono text-stone-600">{row.q4}</td>
-                      <td className="p-2 text-center font-mono font-black text-[#5C3A21] bg-stsn-cream/30 text-xs">{row.finalRating}%</td>
+                      <td className="p-2 text-center font-mono font-black text-[#1B3A6B] bg-stsn-cream/30 text-xs">{row.finalRating}%</td>
                       <td className="p-2 text-center">
                         <span className="bg-green-50 text-green-700 border border-green-200 font-mono font-bold text-[9px] px-1.5 py-0.5 rounded uppercase">PASSED</span>
                       </td>
@@ -668,7 +668,7 @@ export function IDCardPreview({
 
           {/* ===== FRONT FACE ===== */}
           <div className="card-face">
-            <div className="w-full h-full bg-gradient-to-b from-[#2E1C10] via-stsn-brown-dark to-stone-900 text-white p-5 flex flex-col justify-between overflow-hidden relative border-2 border-stsn-gold/40">
+            <div className="w-full h-full bg-gradient-to-b from-[#0A1628] via-stsn-brown-dark to-stone-900 text-white p-5 flex flex-col justify-between overflow-hidden relative border-2 border-stsn-gold/40">
               {/* Decorative glows */}
               <div className="absolute -top-12 -right-12 w-28 h-28 bg-stsn-gold/20 rounded-full blur-2xl pointer-events-none" />
               <div className="absolute top-1/2 left-10 w-24 h-24 bg-stsn-gold-light/10 rounded-full blur-2xl pointer-events-none animate-pulse" />

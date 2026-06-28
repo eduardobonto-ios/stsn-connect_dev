@@ -4,7 +4,7 @@
  */
 
 export const CHART_THEME = {
-  brand: "#5C4533",
+  brand: "#1B3A6B",
   gold: "#C5A059",
   info: "#2563EB",
   success: "#059669",

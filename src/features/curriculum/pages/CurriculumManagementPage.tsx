@@ -419,7 +419,7 @@ export default function CurriculumManagement() {
                         }}
                         className={`w-full text-left p-3.5 rounded-xl border text-xs font-semibold tracking-tight transition-all duration-150 ${
                           isSelected
-                            ? "bg-[#F5F2ED] border-stsn-beige text-[#4A3728] font-bold"
+                            ? "bg-[#F5F2ED] border-stsn-beige text-[#15294D] font-bold"
                             : "bg-white border-transparent text-stone-600 hover:bg-stone-50"
                         }`}
                       >
@@ -439,7 +439,7 @@ export default function CurriculumManagement() {
                 {activeCurriculum ? (
                   <div>
                     <span className="text-[9px] uppercase tracking-widest text-[#A39184] font-bold block">Active Curriculum Target</span>
-                    <h3 className="text-sm font-bold text-[#4A3728] uppercase tracking-wide mt-1">
+                    <h3 className="text-sm font-bold text-[#15294D] uppercase tracking-wide mt-1">
                       {activeCurriculum.name}
                     </h3>
                   </div>
@@ -451,7 +451,7 @@ export default function CurriculumManagement() {
                   <div className="relative">
                     <button
                       onClick={() => setShowConfigMenu(!showConfigMenu)}
-                      className="p-2 text-stone-500 hover:text-[#4A3728] border border-stsn-beige bg-white rounded-xl shadow-sm transition cursor-pointer"
+                      className="p-2 text-stone-500 hover:text-[#15294D] border border-stsn-beige bg-white rounded-xl shadow-sm transition cursor-pointer"
                     >
                       <Settings className="w-4 h-4" />
                     </button>
@@ -482,7 +482,7 @@ export default function CurriculumManagement() {
               {/* Main table content representing subjects assigned to curriculum */}
               <div className="p-6 flex-1 flex flex-col">
                 <div className="flex justify-between items-center mb-4">
-                  <h4 className="text-[#4A3728] font-bold text-sm tracking-tight flex items-center gap-1.5">
+                  <h4 className="text-[#15294D] font-bold text-sm tracking-tight flex items-center gap-1.5">
                     <BookOpen className="w-4.5 h-4.5 text-stsn-gold" />
                     Subjects List
                   </h4>
@@ -498,7 +498,7 @@ export default function CurriculumManagement() {
                         });
                         setIsAddSubjectToCurrModalOpen(true);
                       }}
-                      className="bg-[#4A3728] hover:bg-[#634935] text-[#FFFDF5] text-xs font-bold px-4 py-2 rounded-lg cursor-pointer transition shadow-sm flex items-center gap-1"
+                      className="bg-[#15294D] hover:bg-[#2A4D85] text-[#FFFDF5] text-xs font-bold px-4 py-2 rounded-lg cursor-pointer transition shadow-sm flex items-center gap-1"
                     >
                       <Plus className="w-4 h-4" />
                       Add Subject
@@ -527,8 +527,8 @@ export default function CurriculumManagement() {
                       <tbody className="divide-y divide-[#F5F2ED] text-stone-700 font-semibold">
                         {currentCurriculumSubjects.map((sub, idx) => (
                           <tr key={`${sub.code}-${sub.yearLevel}-${idx}`} className="hover:bg-[#FFFDF5]/70">
-                            <td className="px-6 py-4 font-mono font-bold text-[#4A3728]">{sub.code}</td>
-                            <td className="px-6 py-4 text-[#2D241E]">{sub.name}</td>
+                            <td className="px-6 py-4 font-mono font-bold text-[#15294D]">{sub.code}</td>
+                            <td className="px-6 py-4 text-[#1B2333]">{sub.name}</td>
                             <td className="px-6 py-4 text-center font-mono">{sub.units}</td>
                             <td className="px-6 py-4 text-center">{sub.yearLevel}</td>
                             <td className="px-6 py-4 text-right">
@@ -713,7 +713,7 @@ export default function CurriculumManagement() {
           <div className="bg-white rounded-2xl shadow-2xl border border-stone-200 w-full max-w-lg p-7 animate-fade-in text-stone-800">
             
             <div className="flex flex-col items-center mb-6">
-              <h3 className="text-lg font-bold font-display text-[#4A3728] tracking-tight">New Curriculum</h3>
+              <h3 className="text-lg font-bold font-display text-[#15294D] tracking-tight">New Curriculum</h3>
               <div className="mt-2.5 p-3 rounded-full bg-stsn-cream text-stsn-gold border border-stsn-beige">
                 <Edit className="w-5 h-5 text-[#C5A059]" />
               </div>
@@ -778,7 +778,7 @@ export default function CurriculumManagement() {
               <div className="flex gap-3 pt-4 border-t border-stone-100">
                 <button
                   type="submit"
-                  className="flex-1 bg-[#4D2F1B] hover:bg-[#603D26] text-white py-2.5 rounded-xl font-bold transition"
+                  className="flex-1 bg-[#122A4E] hover:bg-[#1B3A6B] text-white py-2.5 rounded-xl font-bold transition"
                 >
                   Create Curriculum
                 </button>
@@ -800,7 +800,7 @@ export default function CurriculumManagement() {
       {isEditCurrModalOpen && (
         <div className="app-modal-backdrop z-50">
           <div className="bg-white rounded-2xl shadow-2xl border border-stone-200 w-full max-w-sm p-6 animate-fade-in text-stone-800">
-            <h3 className="text-sm font-bold font-display text-[#4A3728] pb-1 border-b mb-3">Rename Curriculum</h3>
+            <h3 className="text-sm font-bold font-display text-[#15294D] pb-1 border-b mb-3">Rename Curriculum</h3>
             
             <form onSubmit={handleRenameActiveCurriculum} className="space-y-4 text-xs font-semibold">
               <div>
@@ -815,7 +815,7 @@ export default function CurriculumManagement() {
               </div>
 
               <div className="flex gap-2">
-                <button type="submit" className="flex-1 bg-[#4A3728] text-white py-2 rounded-lg font-bold">
+                <button type="submit" className="flex-1 bg-[#15294D] text-white py-2 rounded-lg font-bold">
                   Save Changes
                 </button>
                 <button type="button" onClick={() => setIsEditCurrModalOpen(false)} className="flex-1 bg-stone-100 py-2 rounded-lg font-bold">
@@ -833,7 +833,7 @@ export default function CurriculumManagement() {
           <div className="bg-white rounded-2xl shadow-2xl border border-stone-200 w-full max-w-lg p-7 animate-fade-in text-stone-800">
             
             <div className="flex flex-col items-center mb-5">
-              <h3 className="text-lg font-bold font-display text-[#4A3728] tracking-tight">Add Subject</h3>
+              <h3 className="text-lg font-bold font-display text-[#15294D] tracking-tight">Add Subject</h3>
               <div className="mt-2.5 p-3 rounded-full bg-[#FCF8EE] text-stsn-gold border border-stsn-beige">
                 <Edit className="w-5 h-5 text-[#C5A059]" />
               </div>
@@ -892,7 +892,7 @@ export default function CurriculumManagement() {
               <div className="flex gap-3 pt-4 border-t border-stone-100">
                 <button
                   type="submit"
-                  className="flex-1 bg-[#4D2F1B] hover:bg-[#603D26] text-white py-2.5 rounded-xl font-bold transition cursor-pointer"
+                  className="flex-1 bg-[#122A4E] hover:bg-[#1B3A6B] text-white py-2.5 rounded-xl font-bold transition cursor-pointer"
                 >
                   Add Subject
                 </button>

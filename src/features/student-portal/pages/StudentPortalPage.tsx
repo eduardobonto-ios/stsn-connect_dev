@@ -435,7 +435,7 @@ export default function StudentPortal({ subPage, initialStudentId, compact }: { 
                 <span className="text-[9.5px] font-mono text-stone-400 font-bold uppercase block">Enrollment Progress Tracker</span>
                 <span className="text-xs font-bold text-stone-900 uppercase">Interactive Enrollment Milestone</span>
               </div>
-              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-stsn-gold/20 text-[#603513] border border-stsn-gold/30">
+              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[10px] font-bold bg-stsn-gold/20 text-[#15294D] border border-stsn-gold/30">
                 Active Status: {currentStatusString}
               </span>
             </div>
@@ -558,7 +558,7 @@ export default function StudentPortal({ subPage, initialStudentId, compact }: { 
                 {announcements.slice(0, 4).map((ann) => (
                   <div key={ann.id} className="p-3 bg-stsn-cream/30 border border-stsn-beige/40 rounded-xl space-y-1.5 card-gold-accent smooth-hover">
                     <div className="flex justify-between text-[9px] text-stone-400">
-                      <span className="bg-stsn-gold/20 text-[#603513] font-bold font-mono uppercase px-1.5 rounded">{ann.category}</span>
+                      <span className="bg-stsn-gold/20 text-[#15294D] font-bold font-mono uppercase px-1.5 rounded">{ann.category}</span>
                       <span>{ann.date}</span>
                     </div>
                     <h4 className="text-xs font-bold text-stone-900 mt-1.5 leading-snug">{ann.title}</h4>
@@ -590,7 +590,7 @@ export default function StudentPortal({ subPage, initialStudentId, compact }: { 
               <div className="flex flex-col items-center pt-2 select-none">
                 <div className="w-2.5 h-6 bg-stsn-brown-dark rounded-full shadow-inner" />
                 <div className="w-14 h-16 border-l-4 border-r-4 border-stsn-brown rounded-b-2xl relative flex items-center justify-center">
-                  <span className="absolute bottom-1 bg-stsn-gold text-[#1e0a01] font-mono text-[5px] font-bold px-1 rounded uppercase tracking-[0.2px]">
+                  <span className="absolute bottom-1 bg-stsn-gold text-[#0A1628] font-mono text-[5px] font-bold px-1 rounded uppercase tracking-[0.2px]">
                     STSN SECURE
                   </span>
                 </div>
@@ -1014,7 +1014,7 @@ export default function StudentPortal({ subPage, initialStudentId, compact }: { 
                 <tbody className="divide-y divide-stone-100 font-medium text-stone-600">
                   {scopedPayments.filter((p) => p.studentId === student.id).map((pay) => (
                     <tr key={pay.id} className="hover:bg-stone-50/50">
-                      <td className="p-3 font-mono font-bold text-[#6D4C41]">{pay.orNumber}</td>
+                      <td className="p-3 font-mono font-bold text-[#2C4870]">{pay.orNumber}</td>
                       <td className="p-3">{pay.paymentDate}</td>
                       <td className="p-3 font-bold text-stone-800">{pay.term}</td>
                       <td className="p-3 font-semibold uppercase">{pay.paymentMethod}</td>
@@ -1063,7 +1063,7 @@ export default function StudentPortal({ subPage, initialStudentId, compact }: { 
               )}
 
               <div className="space-y-4">
-                <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-[#3E1E09] block">1. Demographic & Personal Information</span>
+                <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-[#0F2347] block">1. Demographic & Personal Information</span>
                 <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                   {[
                     { label: "First Name", value: firstName, setter: setFirstName, required: true },
@@ -1095,7 +1095,7 @@ export default function StudentPortal({ subPage, initialStudentId, compact }: { 
               </div>
 
               <div className="space-y-4 pt-4 border-t border-stone-150">
-                <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-[#3E1E09] block">2. Contact & Address Parameters</span>
+                <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-[#0F2347] block">2. Contact & Address Parameters</span>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   {[
                     { label: "Mobile Contact No", value: contactNo, setter: setContactNo },
@@ -1121,7 +1121,7 @@ export default function StudentPortal({ subPage, initialStudentId, compact }: { 
               </div>
 
               <div className="space-y-4 pt-4 border-t border-stone-150">
-                <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-[#3E1E09] block">3. Emergency / Guardian Contacts</span>
+                <span className="text-[10px] font-mono font-bold uppercase tracking-widest text-[#0F2347] block">3. Emergency / Guardian Contacts</span>
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                   <div>
                     <label className="block text-[10.5px] text-stone-500 font-bold uppercase mb-1">Guardian Name</label>

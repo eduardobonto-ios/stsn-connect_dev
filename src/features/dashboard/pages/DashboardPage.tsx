@@ -851,8 +851,8 @@ export default function Dashboard({
             >
               <defs>
                 <linearGradient id="annualGrad" x1="0" y1="0" x2="0" y2="1">
-                  <stop offset="0%" stopColor="#4A3728" stopOpacity="0.24" />
-                  <stop offset="100%" stopColor="#4A3728" stopOpacity="0.02" />
+                  <stop offset="0%" stopColor="#15294D" stopOpacity="0.24" />
+                  <stop offset="100%" stopColor="#15294D" stopOpacity="0.02" />
                 </linearGradient>
               </defs>
               {[0, 1, 2].map((line) => (
@@ -878,13 +878,13 @@ export default function Dashboard({
                     width={16}
                     height={Math.max(3, barHeight)}
                     rx={5}
-                    fill={isActive ? "#4A3728" : "#d6d3d1"}
+                    fill={isActive ? "#15294D" : "#d6d3d1"}
                     opacity={isActive ? 0.35 : 0.28}
                   />
                 );
               })}
               <path d={annualArea} fill="url(#annualGrad)" />
-              <path d={annualPath} fill="none" stroke="#4A3728" strokeWidth="2.75" strokeLinecap="round" />
+              <path d={annualPath} fill="none" stroke="#15294D" strokeWidth="2.75" strokeLinecap="round" />
 
               {annualPerformance.map((item, i) => {
                 const x = PAD + (i / Math.max(1, annualPerformance.length - 1)) * (W - 2 * PAD);
@@ -897,7 +897,7 @@ export default function Dashboard({
                       x2={x}
                       y1={PAD}
                       y2={H - PAD}
-                      stroke={isActive ? "#4A3728" : "transparent"}
+                      stroke={isActive ? "#15294D" : "transparent"}
                       strokeDasharray="3 3"
                       strokeWidth="1"
                     />
@@ -906,7 +906,7 @@ export default function Dashboard({
                       cy={y}
                       r={isActive ? 5 : 3.5}
                       fill={isActive ? "#2563eb" : "#ffffff"}
-                      stroke="#4A3728"
+                      stroke="#15294D"
                       strokeWidth="2"
                     />
                     <rect

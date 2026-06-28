@@ -7,14 +7,14 @@
   --font-mono: "JetBrains Mono", monospace;
 
   /* Custom STSN Academic Palette */
-  --color-stsn-brown: #5C4533;
-  --color-stsn-brown-dark: #4A3728;
-  --color-stsn-brown-light: #634935;
+  --color-stsn-brown: #1B3A6B;
+  --color-stsn-brown-dark: #15294D;
+  --color-stsn-brown-light: #2A4D85;
   --color-stsn-cream: #FFFDF5;
   --color-stsn-beige: #E5E0D5;
   --color-stsn-gold: #C5A059;
-  --color-stsn-gold-light: #D6CFB5;
-  --color-stsn-text: #2D241E;
+  --color-stsn-gold-light: #E8C873;
+  --color-stsn-text: #1B2333;
 }
 
 :root {
@@ -22,9 +22,9 @@
   --stsn-card-bg: #ffffff;
   --stsn-card-border: #e5e0d5;
   --stsn-card-radius: 0.75rem;
-  --stsn-card-shadow: 0 1px 3px rgba(74, 55, 40, 0.08), 0 10px 24px rgba(74, 55, 40, 0.05);
+  --stsn-card-shadow: 0 1px 3px rgba(15, 35, 71, 0.08), 0 10px 24px rgba(15, 35, 71, 0.05);
   --stsn-muted-text: #78716c;
-  --stsn-heading-text: #2d241e;
+  --stsn-heading-text: #1b2333;
   --stsn-focus-ring: rgba(197, 160, 89, 0.28);
   --stsn-info-bg: #eff6ff;
   --stsn-success-bg: #ecfdf5;
@@ -76,12 +76,12 @@ h3,
    SIDEBAR GRADIENT THEME
    ============================================= */
 .sidebar-gradient {
-  background: linear-gradient(180deg, #2E1C10 0%, #3D2B1F 25%, #4A3728 60%, #5C4533 100%);
+  background: linear-gradient(180deg, #0A1628 0%, #0F2347 25%, #15294D 60%, #1B3A6B 100%);
 }
 
 .sidebar-item-active {
-  background: linear-gradient(135deg, rgba(197,160,89,0.2) 0%, rgba(92,69,51,0.6) 100%);
-  border-left: 3px solid #C5A059;
+  background: linear-gradient(135deg, rgba(212,175,103,0.32) 0%, rgba(27,58,107,0.65) 100%);
+  border-left: 3px solid #D4AF67;
 }
 
 /* =============================================
@@ -96,13 +96,13 @@ h3,
    BUTTON GRADIENTS
    ============================================= */
 .btn-primary-gradient {
-  background: linear-gradient(135deg, #5C4533 0%, #4A3728 50%, #3D2B1F 100%);
-  box-shadow: 0 2px 8px rgba(74,55,40,0.35);
+  background: linear-gradient(135deg, #1B3A6B 0%, #15294D 50%, #0F2347 100%);
+  box-shadow: 0 2px 8px rgba(15,35,71,0.35);
   transition: all 0.2s ease;
 }
 .btn-primary-gradient:hover {
-  background: linear-gradient(135deg, #6B5242 0%, #5C4533 50%, #4A3728 100%);
-  box-shadow: 0 4px 12px rgba(74,55,40,0.45);
+  background: linear-gradient(135deg, #2C5A9E 0%, #1B3A6B 50%, #15294D 100%);
+  box-shadow: 0 4px 12px rgba(15,35,71,0.45);
   transform: translateY(-1px);
 }
 
@@ -118,7 +118,7 @@ h3,
    CARD GRADIENTS
    ============================================= */
 .card-hero-gradient {
-  background: linear-gradient(135deg, #2E1C10 0%, #4A3728 40%, #5C4533 80%, #6B5242 100%);
+  background: linear-gradient(135deg, #0A1628 0%, #15294D 40%, #1B3A6B 80%, #2C5A9E 100%);
 }
 
 .card-stat-gradient {
@@ -135,7 +135,7 @@ h3,
    DASHBOARD WIDGET GRADIENTS
    ============================================= */
 .widget-brown {
-  background: linear-gradient(135deg, #4A3728 0%, #5C4533 100%);
+  background: linear-gradient(135deg, #15294D 0%, #1B3A6B 100%);
 }
 .widget-gold {
   background: linear-gradient(135deg, #C5A059 0%, #A37B3E 100%);
@@ -148,7 +148,7 @@ h3,
    SECTION HEADER GRADIENTS
    ============================================= */
 .section-header-gradient {
-  background: linear-gradient(135deg, #2E1C10 0%, #5C4533 100%);
+  background: linear-gradient(135deg, #0A1628 0%, #1B3A6B 100%);
   color: #FFFDF5;
 }
 
@@ -195,7 +195,7 @@ h3,
    MODAL GRADIENT HEADERS
    ============================================= */
 .modal-header-gradient {
-  background: linear-gradient(135deg, #2E1C10 0%, #4A3728 50%, #5C4533 100%);
+  background: linear-gradient(135deg, #0A1628 0%, #15294D 50%, #1B3A6B 100%);
 }
 
 .app-modal-backdrop {
@@ -223,7 +223,7 @@ h3,
    TAB ACTIVE GRADIENT
    ============================================= */
 .tab-active-gradient {
-  background: linear-gradient(135deg, #4A3728 0%, #5C4533 100%);
+  background: linear-gradient(135deg, #15294D 0%, #1B3A6B 100%);
   color: #FFFDF5;
   border-top: 2px solid #C5A059;
 }
@@ -244,9 +244,9 @@ h3,
    BASIC ED vs COLLEGE SCHOOL BADGES
    ============================================= */
 .badge-basic-ed {
-  background: linear-gradient(135deg, rgba(74,55,40,0.15) 0%, rgba(197,160,89,0.15) 100%);
-  border: 1px solid rgba(74,55,40,0.3);
-  color: #4A3728;
+  background: linear-gradient(135deg, rgba(197,160,89,0.18) 0%, rgba(163,123,62,0.18) 100%);
+  border: 1px solid rgba(163,123,62,0.35);
+  color: #7A5A1E;
 }
 
 .badge-college {
@@ -259,7 +259,7 @@ h3,
    STEPPER GRADIENT
    ============================================= */
 .stepper-active {
-  background: linear-gradient(135deg, #4A3728 0%, #5C4533 100%);
+  background: linear-gradient(135deg, #15294D 0%, #1B3A6B 100%);
   color: #FFFDF5;
   border: 2px solid #C5A059;
 }
@@ -316,7 +316,7 @@ h3,
 }
 .smooth-hover:hover {
   transform: translateY(-1px);
-  box-shadow: 0 4px 16px rgba(74,55,40,0.12);
+  box-shadow: 0 4px 16px rgba(15,35,71,0.12);
 }
 
 /* =============================================
@@ -344,7 +344,7 @@ h3,
 
 .stsn-datatable table.dataTable thead th {
   display: table-cell !important; /* override DataTables 2.x flex layout to prevent left-side sort indicator excess */
-  background: linear-gradient(135deg, #4A3728 0%, #5C4533 100%);
+  background: linear-gradient(135deg, #15294D 0%, #1B3A6B 100%);
   color: #FFFDF5;
   font-family: "JetBrains Mono", monospace;
   font-weight: 700;
@@ -370,7 +370,7 @@ h3,
 .stsn-datatable table.dataTable tbody td {
   padding: 0.6rem 0.9rem;
   border-bottom: 1px solid #F0EAE0;
-  color: #2D241E;
+  color: #1B2333;
 }
 
 .stsn-datatable table.dataTable tbody tr:hover {
@@ -395,7 +395,7 @@ h3,
   padding: 0.35rem 0.75rem;
   font-size: 0.75rem;
   background: #FFFDF5;
-  color: #2D241E;
+  color: #1B2333;
   margin-left: 0.5rem;
 }
 
@@ -411,7 +411,7 @@ h3,
   padding: 0.25rem 0.5rem;
   font-size: 0.75rem;
   background: #FFFDF5;
-  color: #2D241E;
+  color: #1B2333;
 }
 
 .stsn-datatable .dt-paging .dt-paging-button {
@@ -420,7 +420,7 @@ h3,
   padding: 0.3rem 0.65rem;
   font-size: 0.75rem;
   border: 1px solid #E5E0D5;
-  color: #5C4533;
+  color: #1B3A6B;
   background: #FFFDF5;
 }
 
